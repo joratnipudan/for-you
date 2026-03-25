@@ -1,0 +1,31 @@
+#btn-make {
+    bottom: 200px;
+    right: 30px;
+    background-color: rgba(0,0,0,0.3);
+}
+
+.div_btn {
+    position: fixed;
+    cursor: pointer;
+    width: 55px;
+    height: 55px;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    font-size: 2em;
+    line-height: 58px;
+    text-align: center;
+    z-index: 999;
+}
+
+#div-support {
+    bottom: 80px;
+    right: 20px;
+    background-color: rgba(0,0,0,0.3);
+}
+
+body {
+    background: #000;
+    height: 100vh;
+    overflow: hidden;
+}
+
